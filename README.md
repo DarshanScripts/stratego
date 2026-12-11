@@ -1,5 +1,5 @@
 
-# Project: Stratego LLM Test Based Games
+# Stratego – LLM Benchmarking Framework
 
 [Watch a match](semester_data/Stratego%20-%20Demo%20Video%20%28RP%203%29.mp4) · [Research poster](semester_data/Stratego_Poster.pdf) · [Local setup](#2-project-initialization-local-setup)
 
