@@ -1,6 +1,8 @@
 
 # Project: Stratego LLM Test Based Games
 
+[Watch a match](semester_data/Stratego%20-%20Demo%20Video%20%28RP%203%29.mp4) · [Research poster](semester_data/Stratego_Poster.pdf) · [Local setup](#2-project-initialization-local-setup)
+
 ## 1. Introduction
 
 Stratego LLM is a research framework designed to evaluate the strategic reasoning and behavioral characteristics of Large Language Models (LLMs) in an imperfect-information game setting.
